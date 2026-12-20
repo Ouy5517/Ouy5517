@@ -40,6 +40,36 @@ Undergraduate junior in **Data Science & Big Data Technology** at **Shanghai Uni
       <sub><b>能力感知型 7v7 分层战术 RL 推演平台（Pure-CPU ONNX）</b><br/>p99 延迟 0.084 ms · 未见底层能力零样本泛化 +17.5 pp</sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/t1-walk-rcss-v2.gif" alt="Booster T1 RCSS Walk v2" width="100%" /><br/>
+      <sub><b>Booster T1 全向敏捷步态与冲刺（RCSS Walk v2）</b><br/>峰值 vx=2.38 m/s · |wz|=2.85 rad/s · 零摔倒 · <a href="assets/t1-walk-rcss-v2.mp4">MP4</a></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/t2-walk-amp-sprint-v2.gif" alt="Booster T2 AMP Sprint v2" width="100%" /><br/>
+      <sub><b>Booster T2 多源仿生 AMP v2 高速冲刺</b><br/>峰值 vx=4.11 m/s · 20 ms 延迟急停稳停 · 零摔倒 · <a href="assets/t2-walk-amp-sprint-v2.mp4">MP4</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/t1-kick-rcss-r3-1.gif" alt="Booster T1 KickRL R3.1" width="100%" /><br/>
+      <sub><b>Booster T1 双脚自适应全向踢球与助跑衔接（KickRL R3.1）</b><br/>4/4 干净触球零摔倒 · 助跑出球峰值 10.61 m/s · <a href="assets/t1-kick-rcss-r3-1.mp4">MP4</a></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/t1-pass-rcss-pr1.gif" alt="Booster T1 PassRL PR1" width="100%" /><br/>
+      <sub><b>Booster T1 精准地滚传球（PassRL PR1）</b><br/>3/3 干净触球零摔倒 · 球速 3.45 / 5.05 / 7.03 m/s · <a href="assets/t1-pass-rcss-pr1.mp4">MP4</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/t1-dribble-rcss-dr2.gif" alt="Booster T1 DribbleRL DR2" width="100%" /><br/>
+      <sub><b>Booster T1 物理连续带球与 90°/180° 急转（DribbleRL DR2）</b><br/>控球率 100% · 零摔倒 · <a href="assets/t1-dribble-rcss-dr2.mp4">MP4</a></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/t1-dribble-obstacles.gif" alt="Booster T1 DribbleRL Obstacle Avoidance" width="100%" /><br/>
+      <sub><b>Booster T1 物理障碍绕桩带球（L3 杂物场）</b><br/>11.12 s 通关 · 控球率 99.8% · 人/球碰撞 0/0 · <a href="assets/t1-dribble-obstacles.mp4">MP4</a></sub>
+    </td>
+  </tr>
 </table>
 
 ---
